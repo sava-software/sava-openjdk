@@ -63,9 +63,9 @@ jobs:
             release_type: ea
             java_version: &ea-java-version "28"
             java_version_hash: ""
-            java_build: &ea-java-build "25"
-            jdk_sha256_x64: &ea-jdk-sha256-x64 "153fe277dec09662d3975480a3010bac00cccec05be2271d719aa194a7df04e0"
-            jdk_sha256_aarch64: &ea-jdk-sha256-aarch64 "5c26dd3de67c06540b654e750ada428a05d92feb6c5fff9a32a06ff9dd000912"
+            java_build: &ea-java-build "29"
+            jdk_sha256_x64: &ea-jdk-sha256-x64 "d7ae4b5a940e6b4f9c52ce67dad2c41041c205e22e722353c4b9b6c5873a1dd1"
+            jdk_sha256_aarch64: &ea-jdk-sha256-aarch64 "197e4b403dcd22b27d3fd020db8e7495063793898da92f49bfaeafba1286c546"
           - target: alpine
             release_type: ea
             java_version: *ea-java-version

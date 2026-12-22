@@ -16,7 +16,7 @@
 # ("objcopy"), which jlink's --strip-debug needs; see "jlink" in README.md.
 
 # https://www.debian.org/releases/
-FROM debian:trixie@sha256:9c6e381421d0f48d1b8133e573f33c185ee16cbf505eda9c4a8a4791b25ea8a6 AS jdk
+FROM debian:trixie@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS jdk
 
 # The JDK version args are intentionally declared without defaults and the
 # checksums default to empty, so supply each of them with --build-arg. The values
@@ -50,7 +50,7 @@ COPY scripts/stage-rootfs-libs.sh /usr/local/bin/stage-rootfs-libs.sh
 RUN ROOTFS_CXX_LIBS=/rootfs-cxx-libs /usr/local/bin/stage-rootfs-libs.sh
 
 # --- final: debian runtime ---
-FROM debian:trixie@sha256:9c6e381421d0f48d1b8133e573f33c185ee16cbf505eda9c4a8a4791b25ea8a6 AS debian
+FROM debian:trixie@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS debian
 
 ENV LANG=C.UTF-8
 ENV JAVA_HOME=/opt/java
@@ -69,7 +69,7 @@ RUN mkdir -p /rootfs/tmp && chmod 1777 /rootfs/tmp
 CMD [ "java", "--version" ]
 
 # --- final: alpine runtime ---
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS alpine
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS alpine
 
 ENV LANG=C.UTF-8
 ENV JAVA_HOME=/opt/java

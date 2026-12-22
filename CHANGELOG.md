@@ -1,5 +1,12 @@
 # Changelog
 
+## [27.0.6](https://github.com/sava-software/sava-openjdk/compare/27.0.5...27.0.6) (2026-12-22)
+
+
+### Features
+
+* **docker:** update OpenJDK to 28-ea+29, Debian to 13.8 and Alpine to 3.25.1 ([66b0d51](https://github.com/sava-software/sava-openjdk/commit/66b0d51a16e98f45eede43f0abe33fd74606ba5d))
+
 ## [27.0.5](https://github.com/sava-software/sava-openjdk/compare/27.0.4...27.0.5) (2026-11-20)
 
 
